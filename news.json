@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "Club Padel pre-sells £2,500 founder memberships to help fund £2m six-court Shoreham club",
+      "summary": "Club Padel, a £2m six-court indoor club at Fishermans Wharf in Shoreham-by-Sea due to open in March 2027, is selling up to 100 founder memberships at £2,500 a year (including £3,500 of play credit) to help fund the fit-out.",
+      "source": "The Padel Paper",
+      "url": "https://thepadelpaper.com/club-padel-shoreham-west-sussex-membership-model/",
+      "cat": "operators"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Threadneedle Property Unit Trust seeks permission for seven padel courts at Thorpe Arch Estate, Wetherby",
+      "summary": "TPUT has applied to Leeds City Council to convert a vacant building at Thorpe Arch Estate, left empty after Moores Furniture Group's administration, into seven padel courts.",
+      "source": "Yorkshire Post",
+      "url": "https://www.yorkshirepost.co.uk/community/seven-padel-courts-planned-for-leeds-site-which-was-former-ww2-factory-9386393",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Plans lodged for nine-court indoor padel centre in vacant warehouse at Indurent Park, Stone",
+      "summary": "An application to Stafford Borough Council seeks change of use of Unit 3 at Indurent Park, Meaford, near Stone, to a nine-court indoor padel centre open 7am to 11pm daily.",
+      "source": "Express & Star",
+      "url": "https://www.expressandstar.com/news/stone-warehouse-padel-courts-9386158",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Hadleigh farm applies to convert agricultural barn into padel and fitness centre",
+      "summary": "Plans would turn the Bridgewater barn on a 370-acre farm about 1km outside Hadleigh, Suffolk, into a padel and fitness centre with a standard and a junior padel court.",
+      "source": "East Anglian Daily Times",
+      "url": "https://www.eadt.co.uk/news/26774922.hadleigh-farm-applies-turn-barn-padel-centre/",
+      "cat": "property"
+    },
     {
       "date": "2026-11-27",
       "title": "Inspector dismisses appeal for five floodlit padel courts at Apps Court Farm, Walton-on-Thames",
@@ -448,38 +480,6 @@
       "source": "Sussex Express",
       "url": "https://www.sussexexpress.co.uk/news/politics/council/padel-courts-planned-for-lancing-leisure-centre-9129045",
       "cat": "property"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "Four covered padel courts proposed at Birchwood Park Golf and Country Club, Dartford",
-      "summary": "A planning application to Dartford council would remove driving range bays at Birchwood Park in Wilmington to make way for four covered padel courts, an outdoor terrace and a redirected public footpath.",
-      "source": "KentOnline",
-      "url": "https://www.kentonline.co.uk/dartford/news/golf-club-teeing-up-for-new-padel-facilities-345351/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-09-16",
-      "title": "Structuring padel leases for growth: five key points for operators",
-      "summary": "Legal briefing on how operators should structure leases when expanding.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/structuring-padel-leases-for-growth-key-points-for-operators/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-09-15",
-      "title": "The Padel Club raises £3m to triple its footprint",
-      "summary": "Wilmslow-founded operator takes NPIF II / PXN backing to fund eight new sites (Chester, Liverpool, Knutsford, Sheffield, Cardiff, Brighton, Sutton Coldfield), taking it to 85 courts. Reports roughly 100% revenue growth in H1 2026.",
-      "source": "Bdaily",
-      "url": "https://bdaily.co.uk/articles/2026/09/15/padel-club-nets-3-million-to-triple-footprint",
-      "cat": "funding"
-    },
-    {
-      "date": "2026-09-09",
-      "title": "The Bath curse is broken — but padel “must do more to change the narrative”",
-      "summary": "Smash Padel's Rupert Taylor on the Bath opening and the perception problem the industry still has.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/bath-smash-padel-rupert-taylor/",
-      "cat": "openings"
     }
   ]
 }
