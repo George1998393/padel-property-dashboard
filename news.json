@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "PadelHaus gets council approval for 15-year lease and seven courts at Grantham Meres Leisure Centre",
+      "summary": "South Kesteven District Council's cabinet approved a 15-year lease to private operator PadelHaus to redevelop the table tennis centre and outdoor tennis/netball courts into three indoor and four outdoor padel courts. PadelHaus will fund the redevelopment and pay rent to the council.",
+      "source": "Grantham Journal (LincsOnline)",
+      "url": "https://www.lincsonline.co.uk/grantham/news/new-padel-courts-are-a-significant-opportunity-to-bring-a-n-9493868/",
+      "cat": "property"
+    },
     {
       "date": "2026-12-02",
       "title": "Club Padel pre-sells £2,500 founder memberships to help fund £2m six-court Shoreham club",
@@ -31,6 +39,14 @@
       "summary": "Plans would turn the Bridgewater barn on a 370-acre farm about 1km outside Hadleigh, Suffolk, into a padel and fitness centre with a standard and a junior padel court.",
       "source": "East Anglian Daily Times",
       "url": "https://www.eadt.co.uk/news/26774922.hadleigh-farm-applies-turn-barn-padel-centre/",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Padel Hub Group seeks permission for seven-court indoor centre in vacant Beeston industrial units",
+      "summary": "Padel Hub Group Ltd has applied to Leeds City Council to convert vacant industrial units at Lockwood Park, Beeston, into seven indoor padel courts with a cafe, gym and changing facilities, creating 15 jobs.",
+      "source": "South Leeds Life",
+      "url": "https://southleedslife.com/beeston-padel-courts-could-boost-sporting-facilities/",
       "cat": "property"
     },
     {
@@ -464,22 +480,6 @@
       "source": "Padel Underground",
       "url": "https://padelunderground.co.uk/news/uk-padel-milton-keynes-opening/",
       "cat": "openings"
-    },
-    {
-      "date": "2026-09-22",
-      "title": "Scottish Open Padel Championships streamed live on BBC iPlayer",
-      "summary": "Finals from the inaugural Glasgow event went out on BBC iPlayer — a step up in mainstream visibility for UK padel.",
-      "source": "Padel Underground",
-      "url": "https://padelunderground.co.uk/news/scottish-open-padel-championships-2026-bbc-iplayer/",
-      "cat": "market"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "Padel courts planned for Lancing leisure centre",
-      "summary": "South Downs Leisure has applied to Adur District Council to replace an astroturf pitch at Lancing Manor Leisure Centre with three floodlit padel courts; the LTA has endorsed the plan. Decision deadline is 12 November 2026.",
-      "source": "Sussex Express",
-      "url": "https://www.sussexexpress.co.uk/news/politics/council/padel-courts-planned-for-lancing-leisure-centre-9129045",
-      "cat": "property"
     }
   ]
 }
