@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "date": "2026-12-06",
@@ -7,6 +7,14 @@
       "summary": "Leicester City Council has approved a Courtlab planning application for 11 padel courts plus a clubhouse with bar, shop and social area on land off St Oswald Road where former school buildings were demolished. The Herewoode Academy will get use of three courts for five hours a week.",
       "source": "BBC News (via Yahoo News)",
       "url": "https://www.yahoo.com/news/articles/padel-centre-plan-school-land-065804297.html",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Cardiff venue Depot wins approval for six-court padel centre in Dumballs Road warehouse",
+      "summary": "Live music and events venue Depot has been granted permission for a 25,000 sq ft padel centre in a warehouse behind its building off Dumballs Road, Cardiff, with four doubles and two singles courts. The plan is part of a wider effort to turn the area into a multi-use leisure destination.",
+      "source": "Nation.Cymru",
+      "url": "https://nation.cymru/news/plans-for-major-new-leisure-attraction-approved-in-welsh-capital/",
       "cat": "property"
     },
     {
@@ -55,6 +63,14 @@
       "summary": "Padel Hub Group Ltd has applied to Leeds City Council to convert vacant industrial units at Lockwood Park, Beeston, into seven indoor padel courts with a cafe, gym and changing facilities, creating 15 jobs.",
       "source": "South Leeds Life",
       "url": "https://southleedslife.com/beeston-padel-courts-could-boost-sporting-facilities/",
+      "cat": "property"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Everyone Active's three padel courts at Stratford Leisure Centre opened before planning permission",
+      "summary": "Three floodlit padel courts at Stratford Leisure Centre, run by Everyone Active, opened to players before receiving planning permission. Stratford District Council, which owns the land, was due to consider the retrospective application on 2 December with officers recommending approval.",
+      "source": "Stratford Herald",
+      "url": "https://www.stratford-herald.com/news/stratford-s-new-padel-courts-could-get-planning-permission-9493450/",
       "cat": "property"
     },
     {
@@ -464,22 +480,6 @@
       "source": "The Padel Paper",
       "url": "https://thepadelpaper.com/play-padel-group-meadowhall-sheffield-2/",
       "cat": "openings"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Padel clubs and self-employed coaches: legal guidance",
-      "summary": "Myerson Solicitors sets out employment-status risks for operators engaging coaches as self-employed: if a tribunal or HMRC reclassifies them, clubs face backdated holiday pay, minimum wage, pension and tax exposure.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/padel-clubs-and-self-employed-coaches-legal-guidance/",
-      "cat": "operators"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "Southampton council approves six covered padel courts in £1m Outdoor Sports Centre plan",
-      "summary": "Southampton City Council's Cabinet approved plans for six covered padel courts as part of a redevelopment of the Outdoor Sports Centre in Bassett, replacing an underused tennis court and netball area. The £1m scheme is projected to turn a profit within 10 years, with construction due to start in early 2027 and opening expected June 2027.",
-      "source": "Hello Southampton",
-      "url": "https://hellosouthampton.co.uk/six-new-padel-courts-approved-for-southampton-outdoor-sports-centre/",
-      "cat": "property"
     }
   ]
 }
