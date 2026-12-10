@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "Vida Del Padel Wakefield takes court bookings at Navigation Yard",
+      "summary": "Vida Del Padel's Wakefield club at Unit 1, Navigation Yard has five indoor courts (four doubles, one singles) plus a bar/café, coworking space, meeting rooms and a reformer Pilates studio. Courts are bookable on Playtomic, with sessions listed from 15 December.",
+      "source": "Padel Underground",
+      "url": "https://padelunderground.co.uk/news/vida-del-padel-wakefield-opening/",
+      "cat": "openings"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Padel8 in Dewsbury pilots 'world first' switchable privacy glass courts",
+      "summary": "Newly opened six-court Padel8 in Dewsbury (30,000 sq ft) has fitted two courts with glass that switches between clear and frosted, developed in-house and possibly to be sold to other operators. Peak pricing is £48/hour; the owner has held the building since 2020 so pays no rent.",
+      "source": "The Padel Paper",
+      "url": "https://thepadelpaper.com/padel8-in-dewsbury-pioneers-world-first-privacy-glass-concept/",
+      "cat": "operators"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Cheshire East refuses two outdoor padel courts at Crewe working men's club over noise",
+      "summary": "Cheshire East Council refused two canopied outdoor courts at Coppenhall Working Men's Club, off North Street, Crewe, citing unacceptable noise impact on nearby homes; 19 of 20 residents who wrote in objected.",
+      "source": "Northwich & Winsford Guardian (via Yahoo News)",
+      "url": "https://uk.news.yahoo.com/padel-courts-proposal-refused-because-164009162.html",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Titsey Estate wins approval for five padel courts on former farmland in Limpsfield, Surrey",
+      "summary": "Tandridge District Council planning officers approved Titsey Estate Company's plans for five courts (three covered) plus a clubhouse at Broomlands Farm, Limpsfield, treating the site as previously developed green belt land.",
+      "source": "BBC / LDRS (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/articles/five-padel-courts-former-farmland-205430969.html",
+      "cat": "property"
+    },
     {
       "date": "2026-12-06",
       "title": "Leicester City Council approves Courtlab's 11-court padel centre on former Herewoode Academy school land",
@@ -448,38 +480,6 @@
       "source": "The Padel Paper",
       "url": "https://thepadelpaper.com/social-sports-society-wembley-padel-closed/",
       "cat": "operators"
-    },
-    {
-      "date": "2026-10-01",
-      "title": "Padel at the Pub opens first site at The Black Horse, Chesham",
-      "summary": "Padel at the Pub has launched its first site at The Black Horse pub in Chesham, Buckinghamshire, with two courts and a Padel Café, open daily 7am-10pm.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/padel-at-the-pub-black-horse-chesham/",
-      "cat": "openings"
-    },
-    {
-      "date": "2026-09-28",
-      "title": "Britain's first floating padel courts open in Liverpool",
-      "summary": "Vibora Liverpool Waters opened at Princes Dock on 26 September with two courts operating; a third court and clubhouse expansion are planned for later this year.",
-      "source": "Padel Underground",
-      "url": "https://padelunderground.co.uk/news/vibora-liverpool-waters-opening/",
-      "cat": "openings"
-    },
-    {
-      "date": "2026-09-27",
-      "title": "Sunderland padel courts decision due as council recommends approval for Silksworth site",
-      "summary": "Sunderland City Council's planning and highways committee votes on 28 September on Everyone Active's plan to convert four outdoor tennis courts at Silksworth Community Pool, Tennis and Wellness Centre into four covered padel courts; council officers have recommended approval, citing rising padel demand and year-round use of racket-sport facilities.",
-      "source": "Sunderland Echo",
-      "url": "https://www.sunderlandecho.com/health/d-day-looms-in-bid-to-build-new-sunderland-padel-courts-9181441",
-      "cat": "property"
-    },
-    {
-      "date": "2026-09-24",
-      "title": "Seven-court padel club planned for former warehouse in Mold",
-      "summary": "The Lob Padel Club has applied to Flintshire County Council to change Unit 1 on Stephen Gray Road, Bromfield Industrial Estate, from industrial/storage to leisure use for an indoor centre with five doubles and two singles courts (including wheelchair-accessible courts), plus café and shop. The unit sits on protected employment land; the landlord's marketing report said three of seven enquiries for it came from padel operators.",
-      "source": "Deeside.com",
-      "url": "https://www.deeside.com/seven-court-padel-club-planned-for-former-warehouse-in-mold/",
-      "cat": "property"
     }
   ]
 }
