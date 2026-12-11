@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "date": "2026-12-10",
@@ -24,6 +24,22 @@
       "source": "Northwich & Winsford Guardian (via Yahoo News)",
       "url": "https://uk.news.yahoo.com/padel-courts-proposal-refused-because-164009162.html",
       "cat": "property"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Windsor councillors approve three padel courts at Windsor Leisure Centre against officer advice",
+      "summary": "RBWM councillors approved Padel Berkshire's application for three membership and pay-and-play courts replacing an astroturf pitch north of Windsor Leisure Centre. Planning officers had recommended refusal over flood risk, tree loss and loss of open space at Bath Island Pleasure Ground.",
+      "source": "Maidenhead Advertiser",
+      "url": "https://www.maidenhead-advertiser.co.uk/news/council-and-politics/711290/once-in-a-lifetime-opportunity-for-padel-courts-at-windsor-leisure-centre-approved.html",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Padel Haus deal puts 'consolidation' on the agenda; Padelstars expects UK operator M&A within 18 months",
+      "summary": "US operator Padel Haus is acquiring Boston club PADELHUB and says it has raised about $25m in cumulative equity. Padelstars COO Jeevan Gill, whose company runs 15 UK venues, predicted more UK operator mergers and acquisitions over the next 12–18 months.",
+      "source": "The Padel Paper",
+      "url": "https://thepadelpaper.com/padel-industry-consolidation-acquisition-padel-haus/",
+      "cat": "funding"
     },
     {
       "date": "2026-12-07",
@@ -463,22 +479,6 @@
       "summary": "Powerleague is creating five full-time regional padel lead positions across its sites. It has 51 padel courts across 12 football venues, with four more sites adding padel before year end, and aims to add padel to almost half of its 43 football sites.",
       "source": "The Padel Paper",
       "url": "https://thepadelpaper.com/powerleague-regional-padel-leads/",
-      "cat": "operators"
-    },
-    {
-      "date": "2026-10-03",
-      "title": "Padel United is opening 3 covered courts in Redbridge",
-      "summary": "East London facility debuts with three fully covered courts and Playtomic booking.",
-      "source": "Padel Underground",
-      "url": "https://padelunderground.co.uk/news/padel-united-redbridge-opening/",
-      "cat": "openings"
-    },
-    {
-      "date": "2026-10-01",
-      "title": "Social Sport Society's flagship Wembley padel club closes",
-      "summary": "Social Sports Society's three-court Wembley Park club has shut after the developer revoked its lease over unpaid rent. The company has filed notice of intent to appoint administrators and is in a financing dispute with partner Mindspring Padel.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/social-sports-society-wembley-padel-closed/",
       "cat": "operators"
     }
   ]
