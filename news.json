@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Absolute Padel proposes seven-court indoor padel centre at Whitecraigs Rugby Club, Newton Mearns",
+      "summary": "Absolute Padel Ltd has applied to East Renfrewshire Council to fund and operate an indoor centre at Whitecraigs Rugby Club on Aurs Road, with five doubles and two singles courts plus social space and changing facilities. The proposed building would be about 90m long and 25m wide.",
+      "source": "East Renfrewshire News",
+      "url": "https://www.eastrennews.co.uk/news/26810545.seven-court-padel-centre-proposed-newton-mearns/",
+      "cat": "property"
+    },
     {
       "date": "2026-12-10",
       "title": "Vida Del Padel Wakefield takes court bookings at Navigation Yard",
@@ -23,6 +31,14 @@
       "summary": "Cheshire East Council refused two canopied outdoor courts at Coppenhall Working Men's Club, off North Street, Crewe, citing unacceptable noise impact on nearby homes; 19 of 20 residents who wrote in objected.",
       "source": "Northwich & Winsford Guardian (via Yahoo News)",
       "url": "https://uk.news.yahoo.com/padel-courts-proposal-refused-because-164009162.html",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "University of Hull wins approval for three padel courts at Allam Sports Centre",
+      "summary": "Hull City Council has approved, under delegated powers, the University of Hull's plans for two doubles courts and one singles court replacing an underused tennis/netball court at the Allam Sports Centre on Inglemire Lane.",
+      "source": "Insider Media",
+      "url": "https://www.insidermedia.com/news/yorkshire/padel-facilities-at-hull-sports-centre-secure-approval",
       "cat": "property"
     },
     {
@@ -464,22 +480,6 @@
       "source": "The Star",
       "url": "https://www.thestar.co.uk/news/politics/council/sheffield-tennis-club-withdraws-bid-to-get-permission-for-padel-court-after-noise-complaints-9289024",
       "cat": "property"
-    },
-    {
-      "date": "2026-10-13",
-      "title": "Ace Padel nets £500,000 funding to serve up expansion plans",
-      "summary": "Midlands operator Ace Padel received a £500,000 loan from the Midlands Engine Investment Fund II, managed by Frontier Development Capital. It opens its fifth club in Fenton, Stoke-on-Trent on 17 October, with further venues planned for Coventry, Sefton and Morpeth.",
-      "source": "Bdaily",
-      "url": "https://bdaily.co.uk/articles/2026/10/13/500000-boost-helps-serve-up-padel-expansion-plans",
-      "cat": "funding"
-    },
-    {
-      "date": "2026-10-08",
-      "title": "UK 'first' as Powerleague creates 'regional padel lead' roles",
-      "summary": "Powerleague is creating five full-time regional padel lead positions across its sites. It has 51 padel courts across 12 football venues, with four more sites adding padel before year end, and aims to add padel to almost half of its 43 football sites.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/powerleague-regional-padel-leads/",
-      "cat": "operators"
     }
   ]
 }
