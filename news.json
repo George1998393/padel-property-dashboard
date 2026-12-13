@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
       "date": "2026-12-11",
@@ -7,6 +7,14 @@
       "summary": "Absolute Padel Ltd has applied to East Renfrewshire Council to fund and operate an indoor centre at Whitecraigs Rugby Club on Aurs Road, with five doubles and two singles courts plus social space and changing facilities. The proposed building would be about 90m long and 25m wide.",
       "source": "East Renfrewshire News",
       "url": "https://www.eastrennews.co.uk/news/26810545.seven-court-padel-centre-proposed-newton-mearns/",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Plans lodged for two floodlit padel courts at Wirral Grammar School for Girls, Bebington",
+      "summary": "An application (APP/26/01670) for two outdoor floodlit padel courts, enclosed by a three-metre solid fence, has been submitted to Wirral Council for the school's Heath Road site. Public comments are open until 31 December 2026.",
+      "source": "Wirral Today",
+      "url": "https://www.wirraltoday.co.uk/bebington-and-bromborough/plans-for-two-floodlit-padel-courts-at-wirral-grammar-school-for-girls-in-bebington/",
       "cat": "property"
     },
     {
@@ -472,14 +480,6 @@
       "source": "The Padel Paper",
       "url": "https://thepadelpaper.com/world-padel-day-lta-participation/",
       "cat": "market"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Sheffield tennis club withdraws padel court bid after noise complaints",
-      "summary": "Ecclesall Lawn Tennis Club withdrew its retrospective planning application for a padel court before Sheffield's planning committee met on 13 October. Officers had recommended refusal after 28 residents complained about noise, and the council issued an abatement notice in June preventing use of the court.",
-      "source": "The Star",
-      "url": "https://www.thestar.co.uk/news/politics/council/sheffield-tennis-club-withdraws-bid-to-get-permission-for-padel-court-after-noise-complaints-9289024",
-      "cat": "property"
     }
   ]
 }
