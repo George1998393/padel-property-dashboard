@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
+    {
+      "date": "2026-12-12",
+      "title": "Padel Shift and Northumberland Estates to open five-court club at Syon Park, West London",
+      "summary": "Padel Shift, in partnership with Northumberland Estates, will open five padel courts (three covered) on a former estate maintenance yard by the River Brent at the northern edge of Syon Park. The article gives the opening as January 2027 in its lead and spring 2027 later on.",
+      "source": "London Post",
+      "url": "https://london-post.co.uk/padel-shift-and-syon-park-announce-new-west-london-padel-club/",
+      "cat": "openings"
+    },
     {
       "date": "2026-12-11",
       "title": "Absolute Padel proposes seven-court indoor padel centre at Whitecraigs Rugby Club, Newton Mearns",
@@ -471,14 +479,6 @@
       "summary": "UK court supplier Padel Alba has invested EUR 750,000 in a new Alicante factory with an on-site four-court club that doubles as a showroom. The expanded plant could raise output from 10 courts a week to as many as 30.",
       "source": "The Padel Paper",
       "url": "https://thepadelpaper.com/padel-alba-ray-brinkmanis/",
-      "cat": "market"
-    },
-    {
-      "date": "2026-10-20",
-      "title": "LTA: padel hits 1.5 million players across 2,445 courts at 682 British venues",
-      "summary": "On World Padel Day the LTA reported 1.5 million adult and junior players, up from 860,000 at the end of 2025 and 15,000 in 2019. Britain now has 2,445 courts across 682 venues.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/world-padel-day-lta-participation/",
       "cat": "market"
     }
   ]
