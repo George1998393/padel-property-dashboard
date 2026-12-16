@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Dartford officers now back padel courts at Hawley Garden Centre ahead of 17 December vote",
+      "summary": "Planning officers, who first recommended refusal on green belt grounds in November, now suggest approving five padel courts at Hawley Garden Centre after councillors said they were minded to grant permission. Dartford Council's planning committee is due to decide on 17 December.",
+      "source": "News Shopper (via Yahoo)",
+      "url": "https://uk.sports.yahoo.com/news/padel-courts-dartford-garden-centre-160000542.html",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Community group to lodge plans for Highlands' first public padel court in Kingussie",
+      "summary": "The Badenoch Community Project expects to submit a planning application in January for an indoor padel court on the town's former putting green. The development is estimated at about £350,000, and the group is in talks with High Life Highland over management.",
+      "source": "Strathspey Herald",
+      "url": "https://www.strathspey-herald.co.uk/news/plans-for-highlands-first-public-padel-court-in-kingussie-s-452607/",
+      "cat": "property"
+    },
     {
       "date": "2026-12-15",
       "title": "Soul Padel Birchwood opens in Warrington with three covered courts",
@@ -464,22 +480,6 @@
       "source": "Padel Underground",
       "url": "https://padelunderground.co.uk/news/foundry-padel-club-burgess-hill-opening/",
       "cat": "openings"
-    },
-    {
-      "date": "2026-10-27",
-      "title": "Padel's north/south price divide: a statistical deep dive",
-      "summary": "Playskan data shows London padel averages £47 per hour versus £37 in Manchester, £33 in Liverpool and £32 in Leeds, against a UK average of £34. London courts also run at 66% occupancy versus 50% in Manchester.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/padel-prices-north-south-divide/",
-      "cat": "market"
-    },
-    {
-      "date": "2026-10-26",
-      "title": "UK passes 3,000 padel courts landmark",
-      "summary": "Padel Genie counts 3,053 courts across 890 clubs in Britain as of 24 October 2026, with 2,707 in England, 124 in Northern Ireland, 112 in Scotland and 110 in Wales. It expects at least 4,000 courts within a year.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/uk-3000-padel-courts-padel-genie/",
-      "cat": "market"
     }
   ]
 }
