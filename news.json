@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Nuneaton's town-centre padel building still empty as council talks with Te Amo Padel continue",
+      "summary": "The Grayson Place padel building in Nuneaton has still not opened, about 21 months after the council exchanged contracts with operator Te Amo Padel. Cllr Jake Groves said planning concerns over the wider site remain unresolved and talks with Te Amo Padel, including on an amended application, are ongoing.",
+      "source": "Coventry Live (via Yahoo News UK)",
+      "url": "https://uk.news.yahoo.com/nuneaton-town-centres-padel-court-063400820.html",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Rudding Park in Harrogate wins approval for four padel courts",
+      "summary": "North Yorkshire Council has approved plans for four new padel courts at the Rudding Park hotel and spa as part of a major renovation. The plans were lodged in May.",
+      "source": "The Stray Ferret",
+      "url": "https://thestrayferret.co.uk/news/rudding-park-given-green-light-for-new-padel-courts",
+      "cat": "property"
+    },
     {
       "date": "2026-12-17",
       "title": "Stanley Day Padel wins approval for up to six indoor courts at Flint Trade Zone",
@@ -464,22 +480,6 @@
       "source": "Padel Underground",
       "url": "https://padelunderground.co.uk/news/padel-new-clubs-uk-2026/",
       "cat": "market"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "12-court padel venue proposed for Cascades Shopping Centre car park roof in Portsmouth",
-      "summary": "Portsmouth Cascades Padel Limited, alongside developer Padel Tree, has submitted plans to Portsmouth City Council for 11 outdoor rooftop courts on the multi-storey car park plus one indoor court in the centre's atrium.",
-      "source": "Daily Echo (via Yahoo News UK)",
-      "url": "https://uk.news.yahoo.com/padel-courts-set-opened-shopping-110806030.html",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Leeds tennis club seeks permission for two more padel courts as usage hits 87%",
-      "summary": "Chapel Allerton Tennis and Squash Club has applied to Leeds City Council to convert a tennis court into two padel courts. Its design report says weekday 9am-9pm padel usage is about 87%, versus 32% for its outdoor tennis courts.",
-      "source": "Asian Standard",
-      "url": "https://www.asianstandard.co.uk/historic-leeds-tennis-club-plans-500000-expansion-with-new-padel-courts/",
-      "cat": "property"
     }
   ]
 }
