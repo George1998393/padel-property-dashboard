@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Quattro Padel lodges plans for indoor padel centre in Garforth industrial unit",
+      "summary": "Quattro Padel Ltd has applied to Leeds City Council to convert an industrial unit at Cherry Trade Park, Lotherton Way, Garforth, into an indoor padel centre with a pilates studio, café, physio room and changing facilities. The design report says the site attracted little interest from traditional industrial occupiers; consultation runs until 6 January.",
+      "source": "Telegraph & Argus (via Yahoo News UK)",
+      "url": "https://uk.news.yahoo.com/leeds-council-asked-approve-indoor-160022853.html",
+      "cat": "property"
+    },
     {
       "date": "2026-12-18",
       "title": "Nuneaton's town-centre padel building still empty as council talks with Te Amo Padel continue",
@@ -24,6 +32,14 @@
       "source": "Deeside.com",
       "url": "https://deeside.com/empty-flint-trade-zone-unit-can-become-padel-centre-as-plans-approved",
       "cat": "property"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Soul Padel wins approval for scaled-down four-court scheme at Rochdale Cricket Club",
+      "summary": "Rochdale Council has approved Soul Padel Ltd's revised plans for four canopied outdoor courts and a single-storey clubhouse at Rochdale Cricket, Lacrosse and Squash Club, replacing a six-court, two-storey scheme approved in February. Courts may operate 6am to 11pm daily.",
+      "source": "Rochdale Times",
+      "url": "https://www.rochdaletimes.co.uk/cricket-club-serves-up-new-padel-court-plans/",
+      "cat": "operators"
     },
     {
       "date": "2026-12-16",
@@ -464,22 +480,6 @@
       "source": "Sussex Express",
       "url": "https://www.sussexexpress.co.uk/news/politics/council/plans-to-build-padel-tennis-facility-in-crawley-down-submitted-to-council-9345638",
       "cat": "property"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Plans submitted for four covered padel courts at Fitness Factory, Crumlin",
-      "summary": "Fitness Factory has applied to Caerphilly County Borough Council to build four covered padel courts next to its gym on Pen y Fan Industrial Estate. The application (26/0707/FULL) is out for consultation.",
-      "source": "Herald.Wales",
-      "url": "https://herald.wales/south-wales/plans-submitted-for-new-all-weather-padel-courts-in-crumlin/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "At least 23 padel clubs opened across the UK in 2026, Padel Underground count finds",
-      "summary": "Padel Underground's region-by-region round-up lists every UK padel club it could confirm opened between 1 January and 11 November 2026, from Ballymoney to Exeter, with dates and court counts checked against operator, council or press sources. Slazenger Padel Clubs Exeter is the largest, with nine indoor courts, and Padel United Redbridge is London's newest.",
-      "source": "Padel Underground",
-      "url": "https://padelunderground.co.uk/news/padel-new-clubs-uk-2026/",
-      "cat": "market"
     }
   ]
 }
