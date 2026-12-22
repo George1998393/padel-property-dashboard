@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "Three covered padel courts under construction at Kettering Leisure Village",
+      "summary": "Three covered courts are replacing the former volleyball courts at Kettering Leisure Village, with groundworks under way since 9 September. Players are expected on court in the New Year, but no exact opening date has been given.",
+      "source": "East Midlands Padel",
+      "url": "https://eastmidlandspadel.com/news/klv-padel-kettering/",
+      "cat": "openings"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Core Warwickshire padel application for Budbrooke Industrial Estate, Warwick, withdrawn",
+      "summary": "Core Warwickshire Ltd's application to turn Units 9 to 11 on Hiron Way into a padel facility now appears as withdrawn on Warwick District Council's planning record. No reason was given.",
+      "source": "Warwick Nub News",
+      "url": "https://warwick.nub.news/news/local-news/warwicks-new-padel-facility-withdrawn-by-planners-319055",
+      "cat": "property"
+    },
     {
       "date": "2026-12-21",
       "title": "Beedles Padel to open four indoor courts at Beedles Lake Golf Club, Leicestershire, on 11 January",
@@ -24,6 +40,14 @@
       "source": "The Sentinel (via Yahoo News UK)",
       "url": "https://uk.news.yahoo.com/indoor-padel-centre-built-old-130000523.html",
       "cat": "property"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Padello opens six-court indoor padel club at Fairfield Trade Park, Kingston upon Thames",
+      "summary": "Padello opened on Friday 18 December at Fairfield Trade Park in Kingston. The venue has six indoor padel courts and a Pilates and hot sculpt studio.",
+      "source": "Love Kingston",
+      "url": "https://lovekingston.substack.com/p/corridor-care-unacceptable-says-kingston",
+      "cat": "openings"
     },
     {
       "date": "2026-12-18",
@@ -456,30 +480,6 @@
       "source": "Grimsby Live",
       "url": "https://www.grimsbytelegraph.co.uk/news/grimsby-news/new-grimsby-padel-club-promising-11246971",
       "cat": "openings"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Colchester Fitness Centre submits plans for two padel courts at Peartree Leisure Park",
-      "summary": "Colchester Fitness Centre Ltd is seeking to amend an existing consent to build two padel courts with a canopy, enclosures and toilet on 0.2ha of vacant hardstanding off Moss Road.",
-      "source": "Daily Gazette",
-      "url": "https://www.gazette-news.co.uk/news/26741384.colchester-two-padel-courts-parking-plans-submitted/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Pulse Padel's five-court Hawley Garden Centre scheme near Dartford recommended for refusal",
-      "summary": "Dartford council officers recommend refusing Pulse Padel's plans for four double and one single covered court at Hawley Garden Centre, Sutton-at-Hone, citing green belt harm and no evidenced unmet need, despite 245+ letters of support. Planning committee decides on 19 November.",
-      "source": "KentOnline",
-      "url": "https://www.kentonline.co.uk/dartford/news/padel-court-plans-at-garden-centre-recommended-for-refusal-347461/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Plans submitted to convert former Bradford play centre into three-court indoor padel venue",
-      "summary": "An application to Bradford Council seeks to convert vacant Unit 5 Duncombe Way, Lidget Green, off Thornton Road, into three indoor padel courts with changing facilities, viewing areas and a reconfigured 25-space car park.",
-      "source": "Bradford Telegraph and Argus (via Yahoo News UK)",
-      "url": "https://uk.news.yahoo.com/major-plans-submitted-turn-former-030000056.html",
-      "cat": "property"
     }
   ]
 }
