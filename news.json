@@ -1,12 +1,36 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-22",
+      "title": "Pulse Padel wins approval for five-court indoor club at Hawley Garden Centre, Dartford",
+      "summary": "Dartford council's planning committee approved the scheme on 17 December, more than a year after it was submitted in May 2025. It comprises four doubles courts and one singles court under a canopy, plus a café and shop, and drew more than 245 letters of support.",
+      "source": "KentOnline",
+      "url": "https://www.kentonline.co.uk/dartford/news/we-re-delighted-padel-court-plans-at-garden-centre-approv-348742/",
+      "cat": "property"
+    },
     {
       "date": "2026-12-22",
       "title": "Three covered padel courts under construction at Kettering Leisure Village",
       "summary": "Three covered courts are replacing the former volleyball courts at Kettering Leisure Village, with groundworks under way since 9 September. Players are expected on court in the New Year, but no exact opening date has been given.",
       "source": "East Midlands Padel",
       "url": "https://eastmidlandspadel.com/news/klv-padel-kettering/",
+      "cat": "openings"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Padel Up Group takes 40,000 sq ft Mansfield warehouse for its largest club",
+      "summary": "Padel Up Group has secured three units at Windsor Court, Crown Farm Industrial Estate, in a deal brokered by Knight Frank for asset manager Citivale. Five courts are already operating and a fit-out is under way to take the site to nine.",
+      "source": "TheBusinessDesk.com",
+      "url": "https://www.thebusinessdesk.com/eastmidlands/news/2118710-padel-operator-nets-40000-sq-ft-mansfield-warehouse-for-biggest-club-yet",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Serve Padel Club Stone to open two covered courts at Little Stoke Cricket Club",
+      "summary": "The Staffordshire club has a soft launch on 23 December ahead of its official opening on 28 December, with bookings through Playtomic. Stafford Borough Council granted planning permission in May 2026.",
+      "source": "A Little Bit of Stone",
+      "url": "https://alittlebitofstone.com/stones-first-padel-club-to-open-this-week-as-bookings-go-live/",
       "cat": "openings"
     },
     {
@@ -456,30 +480,6 @@
       "source": "Your Thurrock",
       "url": "https://www.yourthurrock.com/2026/11/20/new-padel-courts-could-be-built-on-grays-secondary-school-site-nearby-controversial-54-home-plan/",
       "cat": "property"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Astbury Golf & Lodge Resort near Bridgnorth applies to convert estate barn into two padel courts",
-      "summary": "The owners of the Astbury Golf & Lodge Resort (formerly Astbury Hall) have applied to Shropshire Council to use a barn on the estate to house two padel courts. Documents say the change would be temporary, with a proposed limit of 10 years.",
-      "source": "Express & Star",
-      "url": "https://www.expressandstar.com/news/padel-courts-planned-for-luxury-golf-resort-near-bridgnorth-9360032",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Planning approved for two covered padel courts at Guildford Lido",
-      "summary": "Councillors approved two fully covered, lit padel courts at Guildford Lido, replacing a mini-golf course and an underutilised building that will be demolished.",
-      "source": "Surrey Live",
-      "url": "https://www.getsurrey.co.uk/news/surrey-news/new-padel-courts-coming-popular-34935784",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "The Linden Padel Club sets 28 November opening for four-court Grimsby/Cleethorpes venue",
-      "summary": "Investor-backed Linden Padel Club on Clee Road, next to Cleethorpes Town FC, will open on Saturday 28 November with four doubles courts, racket hire and ball sales.",
-      "source": "Grimsby Live",
-      "url": "https://www.grimsbytelegraph.co.uk/news/grimsby-news/new-grimsby-padel-club-promising-11246971",
-      "cat": "openings"
     }
   ]
 }
