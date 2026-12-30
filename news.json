@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "Hadleigh farm barn conversion to two-court padel and fitness centre approved, Suffolk",
+      "summary": "Planning approval has been granted to convert a Suffolk farm barn into an indoor facility with two padel courts, a fitness studio and parking.",
+      "source": "Padel247",
+      "url": "https://www.padel247.co.uk/padel-news/suffolk-padel-centre-plans-approved/",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "White Lines to open seven-court Nottingham club in early 2027, with Castle Donington to follow",
+      "summary": "White Lines will open its first club on Lenton Lane, Nottingham, with seven indoor padel courts, three pickleball courts, a Pilates studio, bar and kitchen and 80 parking spaces. A second club at Castle Donington is planned for spring 2027.",
+      "source": "East Midlands Padel",
+      "url": "https://eastmidlandspadel.com/news/white-lines-nottingham-castle-donington-2027/",
+      "cat": "operators"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Padel Power Northampton to add four courts at University of Northampton in early 2027",
+      "summary": "Four new courts at the Waterside Campus, open to students and the public, would take the operator to 13 courts across two Northampton sites. A recovery suite and physiotherapy clinic are due to open at its existing club in January 2027.",
+      "source": "East Midlands Padel",
+      "url": "https://eastmidlandspadel.com/news/padel-power-northampton-expansion-2027/",
+      "cat": "operators"
+    },
     {
       "date": "2026-12-29",
       "title": "Premium Padel lodges plans for four outdoor courts at Applemore College, New Forest",
@@ -456,30 +480,6 @@
       "source": "Peterborough Telegraph",
       "url": "https://www.peterboroughtoday.co.uk/your-world/game-on-peterborough-groove-padel-is-ready-to-open-9370317",
       "cat": "openings"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Playskan data: 31% of UK clubs opened in 2026 include a singles court",
-      "summary": "Playskan figures show 31% of British clubs opened in 2026 have at least one singles court (21% in 2025, 12% in 2024), with singles now 7.3% of UK courts. At the 148 clubs offering both formats, singles courts were 59.5% booked over 28 days versus 54.2% for doubles.",
-      "source": "The Padel Paper",
-      "url": "https://thepadelpaper.com/singles-padel-playskan-figures/",
-      "cat": "market"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Club de Padel submits plans for five-court return to Manchester near Mayfield Park",
-      "summary": "Having closed its debut facility at Renaker's New Jackson district, Club de Padel has submitted proposals for five courts on a vacant site at Hoyle Street and Chapelfield Road, east of Mayfield Park.",
-      "source": "Place North West",
-      "url": "https://www.placenorthwest.co.uk/club-de-padel-submits-mayfield-proposals/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Atmos Padel raises £3.3m to fund three new UK clubs",
-      "summary": "North West operator Atmos Padel, backed by Arbor Ventures, has raised £3.3m (a £2.7m equity round plus a £625,000 NatWest debt facility). It runs six outdoor clubs with 23 courts and plans new clubs in Altrincham, Bexhill-on-Sea and Hucknall by end of March 2027.",
-      "source": "Hospitality & Catering News",
-      "url": "https://www.hospitalityandcateringnews.com/2026/11/atmos-padel-raises-3-3m-to-accelerate-uk-club-expansion/",
-      "cat": "funding"
     }
   ]
 }
