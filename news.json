@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "date": "2026-12-30",
@@ -39,6 +39,14 @@
       "summary": "Wardys Padel Club is set to open in mid-January 2027 at Glebe Farm, Leadenham, with two indoor panoramic courts in a converted grain store. Plans include a lounge, coffee bar and showers; the exact opening date and prices are not yet confirmed.",
       "source": "East Midlands Padel",
       "url": "https://eastmidlandspadel.com/news/wardys-padel-club-leadenham/",
+      "cat": "openings"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Saltmarsh Padel opens two indoor courts at Peldon, near Colchester",
+      "summary": "Saltmarsh Padel has officially opened with two panoramic indoor courts at a farm site in Peldon, Essex. Pay-as-you-play starts at £38 for 60 minutes, with memberships at £20 a month or £200 a year.",
+      "source": "Colchester Gazette",
+      "url": "https://www.gazette-news.co.uk/news/26839249.new-saltmarsh-padel-courts-open-peldon-near-colchester/",
       "cat": "openings"
     },
     {
@@ -472,14 +480,6 @@
       "source": "The Padel Paper",
       "url": "https://thepadelpaper.com/regional-uk-padel-capacity-saturation-padel-genie/",
       "cat": "market"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Groove Padel sets 28 November launch for 12-court Peterborough club",
-      "summary": "Groove Padel opens on Newark Road, Peterborough on Saturday 28 November, billed as the largest padel club in the East of England. The 12-court venue is described as a seven-figure investment expected to create around 30 jobs.",
-      "source": "Peterborough Telegraph",
-      "url": "https://www.peterboroughtoday.co.uk/your-world/game-on-peterborough-groove-padel-is-ready-to-open-9370317",
-      "cat": "openings"
     }
   ]
 }
