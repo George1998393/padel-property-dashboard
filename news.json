@@ -1,6 +1,46 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-02",
+      "title": "Chesterfield warehouse earmarked for conversion to padel courts, childcare facility and offices",
+      "summary": "Plans would convert a Chesterfield warehouse into padel courts, a childcare facility and offices, creating six jobs.",
+      "source": "Padel247",
+      "url": "https://www.padel247.co.uk/padel-news/chesterfield-warehouse-padel-plans/",
+      "cat": "property"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Everyone Padel wins approval for Lowestoft's first three padel courts at sixth form college",
+      "summary": "East Suffolk Council approved revised plans for two doubles courts and one singles court on a former multi-use games area at Lowestoft Sixth Form College. No opening date has been announced.",
+      "source": "Off The Glass",
+      "url": "https://offtheglass.uk/news/lowestoft-sixth-form-college-first-padel-courts-approved-east-suffolk/",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Braid Hills golf centre in Edinburgh wins planning permission for three padel courts",
+      "summary": "The golf centre has secured planning permission to build three padel courts, according to an Edinburgh News report.",
+      "source": "DO→PADEL",
+      "url": "https://do-padel.com/dopadel/news/edinburgh-golf-centre-wins-approval-for-padel-courts",
+      "cat": "property"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Pulse Padel to open four-court Peterborough club in January",
+      "summary": "The club at PE1 Retail Park will have three covered courts and one outdoor court. It will be Pulse Padel's fifth site, after three in Kent and one in Huntingdon.",
+      "source": "PadelNation",
+      "url": "https://padelnation.uk/blog/2026/12/30/pulse-padel-to-open-peterborough-club-in-january/",
+      "cat": "openings"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Tingdene Holiday Parks lodges plans for covered padel court at Caldecott Hall, near Great Yarmouth",
+      "summary": "The application to Great Yarmouth Borough Council is for one canopied, floodlit court at Caldecott Hall Golf and Leisure in Fritton. It is under consideration.",
+      "source": "Off The Glass",
+      "url": "https://offtheglass.uk/news/caldecott-hall-fritton-padel-court-plans-great-yarmouth/",
+      "cat": "property"
+    },
     {
       "date": "2026-12-30",
       "title": "Hadleigh farm barn conversion to two-court padel and fitness centre approved, Suffolk",
@@ -440,46 +480,6 @@
       "source": "Stratford Herald",
       "url": "https://www.stratford-herald.com/news/stratford-s-new-padel-courts-could-get-planning-permission-9493450/",
       "cat": "property"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Inspector dismisses appeal for five floodlit padel courts at Apps Court Farm, Walton-on-Thames",
-      "summary": "The appeal against Elmbridge Borough Council failed over insufficient evidence on noise disturbance to protected birds at the nearby South West London Waterbodies SPA, even though the Inspector accepted the scheme under the Green Belt outdoor recreation exception.",
-      "source": "Planning Geek",
-      "url": "https://www.planninggeek.co.uk/2026/padel-court-appeal-walton/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Merton Council to tender for padel and pickleball courts in three South London parks",
-      "summary": "Merton's Cabinet agreed on 23 November to invite tenders to build and manage padel and pickleball courts at Morden Park, Morden Recreation Ground and Haydons Road Recreation Ground (up to six padel courts there), subject to planning; the project exceeds £500,000.",
-      "source": "South London News",
-      "url": "https://southlondonnews.co.uk/local/merton/merton-council/merton-council-approves-padel-and-pickleball-courts-in-south-london-2026/",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Lanhydrock Estates seeks pre-app view on three-court padel facility near Bodmin",
-      "summary": "The Lanhydrock Estates Company has submitted a pre-application enquiry to Cornwall Council for a covered two-court structure plus one outdoor court on a car boot field near Bodmin. The council has raised concerns over the out-of-town location.",
-      "source": "The Post",
-      "url": "https://www.thepost.uk.com/news/planning/proposals-for-padel-court-near-bodmin-met-with-concerns-by-council-976058",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Core Warwickshire applies for certificate to open padel facility on Budbrooke Industrial Estate",
-      "summary": "Core Warwickshire Ltd has applied for a Lawful Development Certificate for a padel facility at Units 9-11 Hiron Way, Budbrooke Industrial Estate, Warwick, which would let it proceed without a full planning application as the units retain indoor sports use.",
-      "source": "Warwick Nub News",
-      "url": "https://warwick.nub.news/news/local-news/plans-for-new-warwick-padel-facility-revealed-316331",
-      "cat": "property"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "S3 Padel operator Social Sports Society enters administration",
-      "summary": "Social Sports Society, the group behind S3 Padel, has entered administration after four years of trading, with RSM UK Restructuring Advisory's Damian Webb and Gordon Thomson appointed joint administrators on 12 November. Its Sutton and Bristol (Filton Park) sites remain bookable on Playtomic, while a planned Canning Town site is understood to have been abandoned.",
-      "source": "YorkshireLive",
-      "url": "https://www.examinerlive.co.uk/news/uk-world-news/uk-padel-company-collapses-administration-34972858",
-      "cat": "operators"
     }
   ]
 }
